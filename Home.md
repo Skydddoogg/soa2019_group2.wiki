@@ -12,8 +12,8 @@
     * ผู้เรียนค้นหา Tutor
     * Review Tutor
     * ยืนยันตัวตน Tutor
+    * Recommender system สำหรับแนะนำ Tutor ให้ผู้เรียน
 * Core services
     * ผู้เรียนสามารถประกาศ Tutor
     * Tutor ประกาศหาผู้เรียน 
-
 
