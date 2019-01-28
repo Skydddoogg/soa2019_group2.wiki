@@ -7,12 +7,12 @@
 * Salogan
     * “ขำนาญในการสอน ช่ำชองในการเรียน”
 * Features
-    * [ผู้เรียนประกาศหา Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/A-learner-posts-for-finding-tutors)
-    * Tutor ประกาศหาผู้เรียน
-    * ผู้เรียนค้นหา Tutor
-    * Review Tutor
-    * Tutor ยืนยันตัวตน
-    * Recommender system สำหรับแนะนำ Tutor ให้ผู้เรียน
+    * [ผู้เรียนประกาศหา Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-1:-A-student-posts-for-finding-tutor)
+    * [Tutor ประกาศหาผู้เรียน](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-2:-A-Tutor-posts-for-finding-students)
+    * [ผู้เรียนค้นหา Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-3:-A-student-searches-for-tutors)
+    * [ผู้เรียนรีวิว Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-4:-A-student-review-tutor)
+    * [Tutor ยืนยันตัวตน](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-5:-A-tutor-requests-for-verifying-him-her-self)
+    * Recommender system สำหรับแนะนำ Tutor ให้ผู้เรียน (There is no user flow.)
 * Core services
     * ผู้เรียนสามารถประกาศ Tutor
     * Tutor ประกาศหาผู้เรียน 
