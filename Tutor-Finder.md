@@ -7,7 +7,7 @@
 * Salogan
     * “ขำนาญในการสอน ช่ำชองในการเรียน”
 * Features
-    * 
+    * [fffff](https://github.com/Skydddoogg/soa2019_group2/wiki/A-learner-posts-for-finding-tutors)
     * Tutor ประกาศหาผู้เรียน
     * ผู้เรียนค้นหา Tutor
     * Review Tutor
