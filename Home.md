@@ -12,6 +12,7 @@
     * [ผู้เรียนค้นหา Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-3:-A-student-searches-for-tutors)
     * [ผู้เรียนรีวิว Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-4:-A-student-review-tutor)
     * [Tutor เสนอสอนให้ผู้เรียน](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-5:-A-tutor-offers-to-teach)
+    * ตอบรับข้อเสนอสอนจาก Tutor
     * Recommender system สำหรับแนะนำ Tutor ให้ผู้เรียน (There is no user flow.)
 * Core services
     * ผู้เรียนสามารถประกาศ Tutor
