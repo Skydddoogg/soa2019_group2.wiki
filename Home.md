@@ -5,7 +5,7 @@
     * รายละเอียดการสอนไม่ครบถ้วนตามความจำเป็น
     * รูปแบบการประกาศไม่เป็นระเบียบเรียบร้อย
 * Salogan
-    * “ขำนาญในการสอน ช่ำชองในการเรียน”
+    * “ชำนาญในการสอน ช่ำชองในการเรียน”
 * Features
     * [ผู้เรียนประกาศหา Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-1:-A-student-posts-for-finding-tutor)
     * [Tutor ประกาศหาผู้เรียน](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-2:-A-Tutor-posts-for-finding-students)
