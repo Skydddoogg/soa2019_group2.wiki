@@ -1,4 +1,9 @@
 ### **User Flow**
-* Step 1: Choose a post to offer an instruction
-* Step 2: Fill in some offer detail
-* Step 3: Confirm to offer 
+* ขั้นตอนที่ 1 : ไปที่หน้านักเรียนประกาศหาผู้สอน
+* ขั้นตอนที่ 2 : ไปหน้าค้นหานักเรียน
+* ขั้นตอนที่ 3 : แสดงผลลัพธ์จากตัวกรองที่กรอกไป
+* ขั้นตอนที่ 4 : เลือกเสนอการสอนให้กับนักเรียนที่ต้องการ
+* ขั้นตอนที่ 5 : ยืนยันข้อความเสนอการสอน
+
+
+<img width="1010" alt="screen shot 2562-02-04 at 00 27 42" src="https://user-images.githubusercontent.com/20952619/52180053-0df30c80-2814-11e9-83c7-9a852585e161.png">
