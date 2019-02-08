@@ -1,11 +1,11 @@
-## **User Flow**
+## **:vertical_traffic_light: User Flow**
 * Step 1: ไปที่หน้าสร้างประกาศหาติวเตอร์
 * Step 2: กรอกฟอร์มสำหรับประกาศหาติวเตอร์
 * Step 3: โพสต์ประกาศ
 * Step 4: ยืนยันโพสต์
 * Step 5: หลังจากโพสต์ประกาศเสร็จแล้วจะกลับสู่หน้าหลัก
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/SOA-User-Flow.001.jpeg)
-## **Detailed Actions**
+## **:scroll: Detailed Actions**
 * **Action: ไปที่หน้าสร้างประกาศหาติวเตอร์**
 
 |Event|Endpoint URL|Service|Database|
