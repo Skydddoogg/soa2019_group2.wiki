@@ -14,22 +14,22 @@
 ---
 * **Action: โพสต์ประกาศ**
 
-|Event|Endpoint URL|Service|Database|DB Pros|DB Cons|
-|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Get finding information	|GET /findingtutorform/findinginformation|-|-|-|-|
+|Event|Endpoint URL|Service|Database|
+|-------------|:-------------:|:-------------:|:-------------:|
+|Get finding information	|GET /findingtutorform/findinginformation|-|-|
 ---
 * **Action: ยืนยันการสร้างประกาศ**
 
-|Event|Endpoint URL|Service|Database|DB Pros|DB Cons|
-|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Get Post a finding statement|POST /findingtutorform/findinginformation/post|-|-|-|-|
+|Event|Endpoint URL|Service|Database|
+|-------------|:-------------:|:-------------:|:-------------:|
+|Get Post a finding statement|POST /findingtutorform/findinginformation/post|-|-|
 ---
 * **Action: กลับไปแก้ไขรายละเอียดประกาศ**
 
-|Event|Endpoint URL|Service|Database|DB Pros|DB Cons|
-|-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Get tutor-finding form|GET /findingtutorform|-|-|-|-|
-|Get finding information|GET /findingtutorform/findinginformation|-|-|-|-|
+|Event|Endpoint URL|Service|Database|
+|-------------|:-------------:|:-------------:|:-------------:|
+|Get tutor-finding form|GET /findingtutorform|-|-|
+|Get finding information|GET /findingtutorform/findinginformation|-|-|
 ---
 * **Action: ยกเลิกการสร้างประกาศ**
 
