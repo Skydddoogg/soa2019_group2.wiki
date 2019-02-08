@@ -16,7 +16,7 @@
 |Event|Endpoint URL|Service|Database|
 |-------------|:-------------:|:-------------:|:-------------:|
 |Get tutor's information|`GET /tutor`|Tutor|NoSQL|
-|Get all review messages|`GET /tutor/reviews`|Tutor Review|NoSQL|
+|Get all review messages for tutor|`GET /tutor/reviews`|Tutor Review|NoSQL|
 ---
 * **Action:** เขียนรีวิวให้ผู้สอน
 
@@ -28,5 +28,5 @@ There is no event
 |Event|Endpoint URL|Service|Database|
 |-------------|:-------------:|:-------------:|:-------------:|
 |Get tutor's information|`GET /tutor`|Tutor|NoSQL|
-|Get all review messages|`GET /tutor/reviews`|Tutor Review|NoSQL|
+|Get all review messages for tutor|`GET /tutor/reviews`|Tutor Review|NoSQL|
 ---
