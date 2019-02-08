@@ -9,11 +9,24 @@
 
 |Event|Endpoint URL|Service|Database|
 |-------------|:-------------:|:-------------:|:-------------:|
-|Search for tutor(s)|`GET /searchtutor`|Tutor Search|NoSQL|
+|Search for tutor|`GET /searchtutor`|Tutor Search|NoSQL|
 ---
 * **Action:** ไปยังหน้าโปรไฟล์ของติวเตอร์
 
 |Event|Endpoint URL|Service|Database|
 |-------------|:-------------:|:-------------:|:-------------:|
-|Search for tutor(s)|`GET /searchtutor`|Tutor Search|NoSQL|
+|Get tutor's information|`GET /tutor`|Tutor|NoSQL|
+|Get all review messages|`GET /tutor/reviews`|Tutor Review|NoSQL|
+---
+* **Action:** เขียนรีวิวให้ผู้สอน
+
+There is no event
+
+---
+* **Action:** ยืนยันการรีวิว
+
+|Event|Endpoint URL|Service|Database|
+|-------------|:-------------:|:-------------:|:-------------:|
+|Get tutor's information|`GET /tutor`|Tutor|NoSQL|
+|Get all review messages|`GET /tutor/reviews`|Tutor Review|NoSQL|
 ---
