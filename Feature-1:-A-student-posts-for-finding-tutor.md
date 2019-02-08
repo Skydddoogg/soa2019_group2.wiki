@@ -8,15 +8,15 @@
 ## **Detailed Actions**
 * **Action: ไปที่หน้าสร้างประกาศหาติวเตอร์**
 
-|Event|Endpoint URL|Service|Database|DB Pros|DB Cons|
-|-----------------------------------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Get tutor-finding form|GET /findingtutorform|-|-|-|-|
+|Event|Endpoint URL|Service|Database|
+|-------------|:-------------:|:-------------:|:-------------:|
+|Get tutor-finding form|GET /findingtutorform|-|-|
 ---
 * **Action: โพสต์ประกาศ**
 
 |Event|Endpoint URL|Service|Database|DB Pros|DB Cons|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Get Get finding information	|GET /findingtutorform/findinginformation|-|-|-|-|
+|Get finding information	|GET /findingtutorform/findinginformation|-|-|-|-|
 ---
 * **Action: ยืนยันการสร้างประกาศ**
 
