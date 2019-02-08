@@ -27,7 +27,7 @@ There is no event
 |Event|Endpoint URL|Service|Database|
 |-------------|:-------------:|:-------------:|:-------------:|
 |Get offers|`GET /offers`|Offer|NoSQL|
-|Accept for a desired offer|`POST /offers/offerdetail/accept`|Offer|NoSQL|
+|Accept for a desired offer|`POST /tutorfindingpost/acceptoffer`|Tutor-Finding Post|SQL|
 ---
 * **Action:** ดูข้อมูลติวเตอร์
 
