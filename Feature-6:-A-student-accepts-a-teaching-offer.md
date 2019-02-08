@@ -34,6 +34,7 @@ There is no event
 |Event|Endpoint URL|Service|Database|
 |-------------|:-------------:|:-------------:|:-------------:|
 |Get tutor's information|`GET /tutor`|Tutor|NoSQL|
+|Get all review messages for tutor|`GET /tutor/reviews`|Tutor Review|NoSQL|
 ---
 * **Action:** ย้อนกลับไปหน้ารายละเอียดข้อเสนอ
 
