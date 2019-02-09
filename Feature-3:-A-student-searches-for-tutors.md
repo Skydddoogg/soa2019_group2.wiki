@@ -50,5 +50,5 @@
 
 |Event|Endpoint URL|Service|Database|
 |-------------|:-------------:|:-------------:|:-------------:|
-|Get a selected tutor information|`GET /findinglearnerform/searchinginformation/tutorinformation`|Get Tutor Information|NoSQL|
+|Get a selected tutor information|`GET /searchingtutorform/searchinginformation/tutorinformation`|Get Tutor Information|NoSQL|
 ---
