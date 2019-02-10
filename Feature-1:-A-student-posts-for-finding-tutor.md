@@ -22,20 +22,20 @@
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
-|Get finding information|`GET /findingtutorform/information/:postid`|Finding Post|
+|Get finding information|`GET /findingtutorform/:postid/information`|Finding Post|
 ---
 * **Action:** ยืนยันการสร้างประกาศ
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
-|Post a finding statement|`POST /findingtutorform/information/:postid/post`|Posting|
+|Post a finding statement|`POST /findingtutorform/:postid/post`|Posting|
 ---
 * **Action:** กลับไปแก้ไขรายละเอียดประกาศ
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
 |Get tutor-finding form|`GET /findingtutorform`|Finding Post|
-|Get finding information|`GET /findingtutorform/information/:postid`|Finding Post|
+|Get finding information|`GET /findingtutorform/:postid/information`|Finding Post|
 ---
 * **Action:** ยกเลิกการสร้างประกาศ
 
