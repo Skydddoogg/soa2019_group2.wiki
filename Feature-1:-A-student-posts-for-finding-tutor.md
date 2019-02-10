@@ -15,25 +15,25 @@
 * **Action:** ไปที่หน้าสร้างประกาศหาติวเตอร์
 
 |Event|Endpoint URL|Service|
-|-------------|-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|
 |Get tutor-finding form|`GET /findingtutorform`|Finding Post|
 ---
 * **Action:** โพสต์ประกาศ
 
 |Event|Endpoint URL|Service|
-|-------------|-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|
 |Get finding information|`GET /findingtutorform/findinginformation/:id`|Finding Post|
 ---
 * **Action:** ยืนยันการสร้างประกาศ
 
 |Event|Endpoint URL|Service|
-|-------------|-------------|:-------------:|
+|-------------|:-------------:|:-------------:|
 |Post a finding statement|`POST /findingtutorform/findinginformation/:id/post`|Posting|
 ---
 * **Action:** กลับไปแก้ไขรายละเอียดประกาศ
 
 |Event|Endpoint URL|Service|
-|-------------|-------------|:-------------:|
+|-------------|:-------------:|:-------------:|
 |Get tutor-finding form|`GET /findingtutorform`|Finding Post|
 |Get finding information|`GET /findingtutorform/findinginformation/:id`|Finding Post|
 ---
