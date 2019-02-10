@@ -4,18 +4,28 @@
 * Step 3: ดูข้อมูลของติวเตอร์ที่เป็นผู้ยื่นข้อเสนอ
 * Step 4: กดยืนยันการรับข้อเสนอ
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/SOA-User-Flow.006.jpeg)
+## **:zap: Services**
+* `Offer service`
+   * **Database**: NoSQL
+* `Tutor-Finding Post service`
+   * **Database**: NoSQL
+* `Tutor Review service`
+   * **Database**: NoSQL
+* `Tutor service`
+   * **Database**: NoSQL
+
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้ารายการข้อเสนอ
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get offers|`GET /offers`|Offer|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get offers|`GET /offers`|Offer|
 ---
 * **Action:** ไปยังหน้ารายละเอียดข้อเสนอ
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get offer detail|`GET /offers/offerdetail`|Offer|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get offer detail|`GET /offers/offerdetail/:offerid`|Offer|
 ---
 * **Action:** ตรวจสอบรายละเอียดข้อเสนอ
 
@@ -24,29 +34,29 @@ There is no event
 ---
 * **Action:** ยืนยันการรับข้อเสนอ
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get offers|`GET /offers`|Offer|NoSQL|
-|Accept for a desired offer|`POST /tutorfindingpost/acceptoffer`|Tutor-Finding Post|SQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get offers|`GET /offers`|Offer|
+|Accept for a desired offer|`POST /tutorfindingpost/:postid/acceptoffer`|Tutor-Finding Post|
 ---
 * **Action:** ดูข้อมูลติวเตอร์
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get tutor's information|`GET /tutor`|Tutor|NoSQL|
-|Get all review messages for tutor|`GET /tutor/reviews`|Tutor Review|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get tutor's information|`GET /tutor/:tutorid`|Tutor|
+|Get all review messages for tutor|`GET /tutor/:tutorid/reviews`|Tutor Review|
 ---
 * **Action:** ย้อนกลับไปหน้ารายละเอียดข้อเสนอ
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get offer detail|`GET /offers/offerdetail`|Offer|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get offer detail|`GET /offers/offerdetail/:offerid`|Offer|
 ---
 * **Action:** ย้อนกลับไปหน้ารายการข้อเสนอ
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get offers|`GET /offers`|Offer|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get offers|`GET /offers`|Offer|
 ---
 * **Action:** ตรวจสอบรายละเอียดข้อเสนอ
 
