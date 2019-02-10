@@ -6,7 +6,7 @@
 * Step 5: หลังจากโพสต์ประกาศเสร็จแล้วจะกลับสู่หน้าหลัก
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/SOA-User-Flow.002.jpeg?raw=true)
 ## **:zap: Services**
-* `Finding Post service`
+* `Learner-Finding Post service`
    * **Database**: NoSQL
 * `Posting service`
    * **Database**: NoSQL
@@ -16,13 +16,13 @@
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
-|Get learner-finding form|`GET /findinglearnerform`|Finding Form|
+|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|
 ---
 * **Action:** โพสต์ประกาศ
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
-|Get finding information|`GET /findinglearnerform/information/:id`|Finding Information|
+|Get finding information|`GET /findinglearnerform/information/:id`|Learner-Finding Post|
 ---
 * **Action:** ยืนยันการสร้างประกาศ
 
@@ -34,8 +34,8 @@
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
-|Get learner-finding form|`GET /findinglearnerform`|Finding Form|
-|Get finding information|`GET /findinglearnerform/information/:id`|Finding Information|
+|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|
+|Get finding information|`GET /findinglearnerform/information/:id`|Learner-Finding Post|
 ---
 * **Action: ยกเลิกการสร้างประกาศ**
 
