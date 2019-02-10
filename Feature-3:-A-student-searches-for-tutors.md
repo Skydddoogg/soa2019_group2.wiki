@@ -4,30 +4,36 @@
 * Step 3: เลือกติวเตอร์จากผลลัพธ์การค้นหาที่ปรากฏ
 * Step 4: ติดต่อติวเตอร์เพื่อสอบถามข้อมูลเพิ่มเติม
 ![](https://raw.githubusercontent.com/Skydddoogg/soa2019_group2/master/images/SOA-User-Flow.003.jpeg?raw=true)
+## **:zap: Services**
+* `Search service`
+   * **Database**: NoSQL
+* `Tutor service`
+   * **Database**: NoSQL
+
 ## **:scroll: Detailed Actions**
 * **Action:** เข้าไปยังหน้าสำหรับค้นหาติวเตอร์
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get tutor-searching form|`GET /searchingtutorform`|Searching Form|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get search form|`GET /searchform`|Search|
 ---
 * **Action:** ค้นหาตามชื่อและตัวกรองที่ได้กำหนดลงไป
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get searching information|`GET /searchingtutorform/searchinginformation`|Searching Information|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Search|`GET /searchform/search`|Search|
 ---
 * **Action:** เลือกติวเตอร์จากผลลัพธ์การค้นหาที่ปรากฏ
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get a selected tutor information|`GET /findinglearnerform/searchinginformation/tutorinformation`|Get Tutor Information|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get a selected tutor's information|`GET /tutor/:tutorid/information`|Tutor|
 ---
 * **Action:** ติดต่อติวเตอร์เพื่อสอบถามข้อมูลเพิ่มเติม
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Contact a selected tutor|`GET /findinglearnerform/searchinginformation/tutorinformation/contact`|Contact|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|See tutor's contacts|`GET /tutor/:tutorid/information/contacts`|Tutor|
 ---
 * **Action:** ยกเลิกการค้นหา
 
@@ -36,19 +42,19 @@
 ---
 * **Action:** ย้อนกลับไปค้นหาติวเตอร์ใหม่อีกครั้ง
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get tutor-searching form|`GET /searchingtutorform`|Searching Form|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get search form|`GET /searchform`|Search|
 ---
 * **Action:** ย้อนกลับไปเลือกติวเตอร์คนอื่นจากผลลัพธ์
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get searching information|`GET /searchingtutorform/searchinginformation`|Searching Information|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Search|`GET /searchform/search`|Search|
 ---
 * **Action:** ยกเลิกการติดต่อกับติวเตอร์
 
-|Event|Endpoint URL|Service|Database|
-|-------------|:-------------:|:-------------:|:-------------:|
-|Get a selected tutor information|`GET /searchingtutorform/searchinginformation/tutorinformation`|Get Tutor Information|NoSQL|
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get a selected tutor's information|`GET /tutor/:tutorid/information`|Tutor|
 ---
