@@ -25,11 +25,16 @@
 |-------------|:-------------:|:-------------:|
 |Get student posts|`GET /studentposts`|Student|
 ---
-* **Action:** ไปยังหน้าค้นหานักเรียน
+* **Action:** ไปหน้าค้นหานักเรียน
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
 |Get search student form|`GET /searchstudent`|Search student service|
+---
+* **Action:** ไปหน้าค้นหานักเรียน
+
+There is no event
+
 ---
 * **Action:** แสดงผลลัพธ์จากตัวกรองที่กรอกไป
 
@@ -37,11 +42,22 @@
 |-------------|:-------------:|:-------------:|
 |Get search result|`GET /studentsearch/searchresult`|Search student service|
 ---
+
+* **Action:** เปลี่ยนตัวกรองที่กรอกไปใหม่
+
+There is no event
+
+---
 * **Action:** เลือกเสนอการสอนให้กับนักเรียน
 
 |Event|Endpoint URL|Service|
 |-------------|:-------------:|:-------------:|
 |Get teaching offer|`GET /offers/:studentId/teachingoffer`|Offer|
+---
+* **Action:** ยกเลิกข้อความเสนอการสอน
+
+There is no event
+
 ---
 * **Action:** ยืนยันข้อความเสนอการสอน
 
