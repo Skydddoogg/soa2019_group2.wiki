@@ -7,3 +7,45 @@
 
 
 <img width="1010" alt="screen shot 2562-02-04 at 00 27 42" src="https://user-images.githubusercontent.com/20952619/52180053-0df30c80-2814-11e9-83c7-9a852585e161.png">
+
+
+## **:zap: Services**
+* `Search student service`
+   * **Database**: NoSQL
+* `Student service`
+   * **Database**: NoSQL
+* `Offer service`
+   * **Database**: NoSQL
+
+
+## **:scroll: Detailed Actions**
+* **Action:** ไปที่หน้านักเรียนประกาศหาผู้สอน
+
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get student posts|`GET /studentposts`|Student|
+---
+* **Action:** ไปยังหน้าค้นหานักเรียน
+
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get search student form|`GET /searchstudent`|Search student service|
+---
+* **Action:** แสดงผลลัพธ์จากตัวกรองที่กรอกไป
+
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get search result|`GET /studentsearch/searchresult`|Search student service|
+---
+* **Action:** เลือกเสนอการสอนให้กับนักเรียน
+
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get teaching offer|`GET /offers/:studentId/teachingoffer`|Offer|
+---
+* **Action:** ยืนยันข้อความเสนอการสอน
+
+|Event|Endpoint URL|Service|
+|-------------|:-------------:|:-------------:|
+|Get student posts|`GET /studentposts`|Student|
+---
