@@ -14,31 +14,63 @@
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้าสร้างประกาศหาติวเตอร์
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get tutor-finding form|`GET /findingtutorform`|Finding Post|
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ฟอร์มกรอกข้อมูลสำหรับการสร้างประกาศหาติวเตอร์
+
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get tutor-finding form|`GET /findingtutorform`|Finding Post|-|-|
 ---
 * **Action:** โพสต์ประกาศ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get finding information|`GET /findingtutorform/:postid/information`|Finding Post|
+   * **Descriptive view**
+      * `Input`: -
+      * `Output`: กล่องข้อความแจ้งยืนยันการโพสต์ประกาศ
+
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get finding information|`GET /findingtutorform/:postid/information`|Finding Post|Post ID|ข้อมูลประกาศ|
 ---
 * **Action:** ยืนยันการสร้างประกาศ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Post a finding statement|`POST /findingtutorform/:postid/post`|Posting|
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ข้อมูลอีเมลและสถานะของผู้ใช้ (ผู้เรียน, ผู้สอน)
+
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Post a finding statement|`POST /findingtutorform/:postid/post`|Posting|Post ID|-|
+|Get user's emain and status|`GET /student/:studentid/information`|Student|Student ID|ข้อมูลอีเมลและสถานะ|
 ---
 * **Action:** กลับไปแก้ไขรายละเอียดประกาศ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get tutor-finding form|`GET /findingtutorform`|Finding Post|
-|Get finding information|`GET /findingtutorform/:postid/information`|Finding Post|
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ฟอร์มกรอกข้อมูลสำหรับการสร้างประกาศหาติวเตอร์
+
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get tutor-finding form|`GET /findingtutorform`|Finding Post|-|-|
+|Get finding information|`GET /findingtutorform/:postid/information`|Finding Post|Post ID|ข้อมูลประกาศ|
 ---
 * **Action:** ยกเลิกการสร้างประกาศ
 
-   There is no event.
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ข้อมูลอีเมลและสถานะของผู้ใช้ (ผู้เรียน, ผู้สอน)
 
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get user's emain and status|`GET /student/:studentid/information`|Student|Student ID|ข้อมูลอีเมลและสถานะ|
 ---
