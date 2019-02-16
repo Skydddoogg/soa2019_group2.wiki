@@ -6,7 +6,7 @@
 * ขั้นตอนที่ 5: หลังจากโพสต์ประกาศเสร็จแล้วจะกลับสู่หน้าหลัก
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/SOA-User-Flow.001.jpeg)
 ## **:zap: Services**
-* `Finding Post service`
+* `Tutor-Finding Post service`
    * **Database**: Firebase real-time database
 * `Posting service`
    * **Database**: Firebase real-time database
