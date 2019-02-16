@@ -48,7 +48,7 @@
 
 |Event|Endpoint URL|Service|Request|Response|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|
-|Post a finding statement|`POST /findingtutorform/:postid/post`|Posting|Post ID|-|
+|Post a finding statement|`POST /findingtutorform/:postid/post`|Posting|Post ID|Success/Fail message|
 |Get user's emain and status|`GET /student/:studentid/information`|Student|Student ID|ข้อมูลอีเมลและสถานะ|
 ---
 * **Action:** กลับไปแก้ไขรายละเอียดประกาศ
