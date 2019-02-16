@@ -7,9 +7,11 @@
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/SOA-User-Flow.002.jpeg?raw=true)
 ## **:zap: Services**
 * `Learner-Finding Post service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 * `Posting service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
+* `Tutor service`
+   * **Database**: Firebase real-time database
 
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้าสร้างประกาศหาผู้เรียน
