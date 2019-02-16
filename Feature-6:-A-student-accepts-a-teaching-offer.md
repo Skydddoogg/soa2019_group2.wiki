@@ -6,13 +6,13 @@
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/SOA-User-Flow.006.jpeg)
 ## **:zap: Services**
 * `Offer service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 * `Tutor-Finding Post service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 * `Tutor Review service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 * `Tutor service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้ารายการข้อเสนอ
