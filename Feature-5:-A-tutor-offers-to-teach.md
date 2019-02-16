@@ -1,4 +1,4 @@
-### **UI**
+### **:scissors: Prototype**
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A%20tutor%20offers%20to%20teach1.png?raw=true)
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A%20tutor%20offers%20to%20teach2.png?raw=true)
 ### **User Flow**
