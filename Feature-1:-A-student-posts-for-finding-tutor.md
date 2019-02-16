@@ -1,3 +1,5 @@
+## **UI**
+![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A-student-posts-for-finding-tutor.png?raw=true)
 ## **:vertical_traffic_light: User Flow**
 * ขั้นตอนที่ 1: ไปที่หน้าสร้างประกาศหาติวเตอร์
 * ขั้นตอนที่ 2: กรอกฟอร์มสำหรับประกาศหาติวเตอร์
