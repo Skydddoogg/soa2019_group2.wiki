@@ -7,12 +7,26 @@
 ## **:zap: Services**
 * `Tutor service`
    * **Database**: Firebase real-time database
+      * Pros:
+      * Cons:
 * `Tutor Search service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * สามารถดึง object ของติวเตอร์โดยเป็น class model ทำให้สามารถดึงข้อมูลมาทีเดียว แล้วค่อยทำไปใช้ในหน้าดูข้อมูลติวเตอร์ได้
+      * Cons:
+         * ไม่จำเป็นต้องใช้ความเร็วขนาด real-time
 * `Tutor Review service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * ทำให้ผู้ใช้ที่อยู่ในหน้าดูโปรไฟล์ติวเตอร์ สามารถเห็นรีวิวแบบ real-time
+      * Cons:
+         * firebase ต้องดึงข้อมูลรีวิวทั้งหมด จึงทำให้เกิดความล่าช้าเนื่องจากข้อมูลมีขนาดใหญ่
 * `Review Posting service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * เมื่อผู้ใช้ทำการโพสต์รีวิว จะทำให้ข้อมูลฝั่งผู้ใช้ที่กำลังดูโพสต์มีการอัพเดตทันที
+      * Cons:
+         * รูปแบบข้อมูลของการรีวิวไม่เหมาะกับการเก็บแบบ JSON
 
 ## **:scroll: Detailed Actions**
 * **Action:** ค้นหาผู้สอน
