@@ -7,12 +7,29 @@
 ## **:zap: Services**
 * `Offer service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * หากมีการยื่นข้อเสนองานสอนมา จะทำให้ผู้ที่ได้รับข้อเสนอมีการแจ้งเตือนทันที
+      * Cons:
+         * รูปแบบข้อมูลของการส่งข้อเสนอไม่เหมาะกับการเก็บแบบ JSON
 * `Tutor-Finding Post service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * ข้อมูลเหมาะกับการเก็บแบบ JSON เนื่องจากไม่จำเป็นต้อง Unique ข้อมูล (Non-Primary Key) และ firebase สามารถเจนเป็น hash ให้อัตโนมัติ
+      * Cons:
+         * ไม่จำเป็นต้องใช้ความเร็วขนาด Real-time
 * `Tutor Review service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * ทำให้ผู้ใช้ที่อยู่ในหน้าดูโปรไฟล์ติวเตอร์ สามารถเห็นรีวิวแบบ real-time
+      * Cons:
+         * firebase ต้องดึงข้อมูลรีวิวทั้งหมด จึงทำให้เกิดความล่าช้าเนื่องจากข้อมูลมีขนาดใหญ่
 * `Tutor service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * เนื่องจากเป็น NoSQL ทำให้ประหยัด Query ไม่ต้อง join ข้อมูลหลาย table เราสามารถดึงออกมาเป็นก้อน object ผ่าน class model
+         * หากติวเตอร์มีการอัพเดทข้อมูลจะทำให้ผู้เรียนสามารถเห็นข้อมูลที่เปลี่ยนแปลงได้ทันที เช่น เวลาที่สะดวกสอน
+      * Cons:
+         * firebase ต้องดึงข้อมูลติวเตอร์ทั้งหมด จึงทำให้เกิดความล่าช้าเนื่องจากข้อมูลมีขนาดใหญ่ 
 
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้ารายการข้อเสนอ
