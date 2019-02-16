@@ -15,35 +15,58 @@
 * **Action:** ไปที่หน้าสร้างประกาศหาผู้เรียน
    * **Descriptive view**
       * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
-      * `Output`: ฟอร์มกรอกข้อมูลสำหรับการสร้างประกาศหาติวเตอร์
+      * `Output`: ฟอร์มกรอกข้อมูลสำหรับการสร้างประกาศหาผู้เรียน
 
    * **Technical view**
 
 |Event|Endpoint URL|Service|Request|Response|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|
-|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|||
+|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|-|-|
 ---
 * **Action:** โพสต์ประกาศ
+   * **Descriptive view**
+      * `Input`: -
+      * `Output`: กล่องข้อความแจ้งยืนยันการโพสต์ประกาศ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get finding information|`GET /findinglearnerform/:postid/information`|Learner-Finding Post|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get finding information|`GET /findinglearnerform/:postid/information`|Learner-Finding Post|Post ID|ข้อมูลประกาศ|
 ---
 * **Action:** ยืนยันการสร้างประกาศ
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ข้อมูลอีเมลและสถานะของผู้ใช้ (ผู้เรียน, ผู้สอน)
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Post a finding statement|`POST /findinglearnerform/:postid/post`|Posting|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Post a finding statement|`POST /findinglearnerform/:postid/post`|Posting|Post ID|-|
+|Get user's emain and status|`GET /tutor/:tutorid/information`|Tutor|Tutor ID|ข้อมูลอีเมลและสถานะ|
 ---
 * **Action:** กลับไปแก้ไขรายละเอียดประกาศ
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ฟอร์มกรอกข้อมูลสำหรับการสร้างประกาศหาผู้เรียน
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|
-|Get finding information|`GET /findinglearnerform/:postid/information`|Learner-Finding Post|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|-|-|
+|Get finding information|`GET /findinglearnerform/:postid/information`|Learner-Finding Post|Post ID|ข้อมูลประกาศ|
 ---
 * **Action: ยกเลิกการสร้างประกาศ**
 
-   There is no event.
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ข้อมูลอีเมลและสถานะของผู้ใช้ (ผู้เรียน, ผู้สอน)
 
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get user's emain and status|`GET /tutor/:tutorid/information`|Tutor|Tutor ID|ข้อมูลอีเมลและสถานะ|
 ---
