@@ -8,10 +8,21 @@
 ## **:zap: Services**
 * `Learner-Finding Post service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * ข้อมูลเหมาะกับการเก็บแบบ JSON เนื่องจากไม่จำเป็นต้อง Unique ข้อมูล(Non-Primary Key) และ firebase สามารถเจนเป็น hash ให้อัตโนมัติ
+      * Cons:
+         * ไม่จำเป็นต้องใช้ความเร็วขนาด real-time
 * `Posting service`
    * **Database**: Firebase real-time database
+      * Pros:
+      * Cons:
 * `Tutor service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * เนื่องจากเป็น NoSQL ทำให้ประหยัด Query ไม่ต้อง join ข้อมูลหลาย table เราสามารถดึงออกมาเป็นก้อน object ผ่าน class model
+         * หากติวเตอร์มีการอัพเดทข้อมูลจะทำให้ผู้เรียนสามารถเห็นข้อมูลที่เปลี่ยนแปลงได้ทันที เช่น เวลาที่สะดวกสอน
+      * Cons:
+         * firebase ต้องดึงข้อมูลติวเตอร์ทั้งหมด จึงทำให้เกิดความล่าช้าเนื่องจากข้อมูลมีขนาดใหญ่ 
 
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้าสร้างประกาศหาผู้เรียน
