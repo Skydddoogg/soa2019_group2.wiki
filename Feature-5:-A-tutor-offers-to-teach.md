@@ -14,11 +14,11 @@
 
 ## **:zap: Services**
 * `Search student service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 * `Student service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 * `Offer service`
-   * **Database**: NoSQL
+   * **Database**: Firebase real-time database
 
 
 ## **:scroll: Detailed Actions**
