@@ -9,7 +9,7 @@
 * `Tutor-Finding Post service`
    * **Database**: Firebase real-time database
       * Pros:
-         * ข้อมูลเหมาะกับการเก็บแบบ JSON เนื่องจากไม่จำเป็นต้อง Unique ข้อมูล(Non-Primary Key) และ firebase สามารถเจนเป็น hash ให้อัตโนมัติ
+         * ข้อมูลเหมาะกับการเก็บแบบ JSON เนื่องจากไม่จำเป็นต้อง Unique ข้อมูล (Non-Primary Key) และ firebase สามารถเจนเป็น hash ให้อัตโนมัติ
       * Cons:
          * ไม่จำเป็นต้องใช้ความเร็วขนาด Real-time
 * `Posting service`
