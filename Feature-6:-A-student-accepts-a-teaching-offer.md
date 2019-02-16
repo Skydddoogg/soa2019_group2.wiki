@@ -16,16 +16,26 @@
 
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้ารายการข้อเสนอ
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: รายการข้อเสนอที่ได้รับ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get offers|`GET /offers`|Offer|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get offers|`GET /offers/:studentid`|Offer|Student ID|รายการข้อเสนอ|
 ---
 * **Action:** ไปยังหน้ารายละเอียดข้อเสนอ
+   * **Descriptive view**
+      * `Input`: ข้อเสนอที่ถูกเลือก
+      * `Output`: รายละเอียดข้อเสนอ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get offer detail|`GET /offers/offerdetail/:offerid`|Offer|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get offer detail|`GET /offers/:studentid/offerdetail/:offerid`|Offer|Offer ID และ Student ID|ข้อมูลข้อเสนอ|
 ---
 * **Action:** ตรวจสอบรายละเอียดข้อเสนอ
 
@@ -33,30 +43,50 @@ There is no event
 
 ---
 * **Action:** ยืนยันการรับข้อเสนอ
+   * **Descriptive view**
+      * `Input`: ข้อเสนอที่ถูกเลือก
+      * `Output`: กล่องข้อความแจ้งการยืนยันที่จะรับข้อเสนอ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get offers|`GET /offers`|Offer|
-|Accept for a desired offer|`POST /tutorfindingpost/:postid/acceptoffer`|Tutor-Finding Post|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get offers|`GET /offers/:studentid`|Offer|Student ID|รายการข้อเสนอ|
+|Accept for a desired offer|`POST /tutorfindingpost/:postid/acceptoffer`|Tutor-Finding Post|Post ID|Success/Fail message|
 ---
 * **Action:** ดูข้อมูลติวเตอร์
+   * **Descriptive view**
+      * `Input`: ข้อเสนอที่ถูกเลือก
+      * `Output`: โปรไฟล์ของติวเตอร์
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get tutor's information|`GET /tutor/:tutorid`|Tutor|
-|Get all review messages for tutor|`GET /tutor/:tutorid/reviews`|Tutor Review|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get tutor's information|`GET /tutor/:tutorid`|Tutor|Tutor ID|ข้อมูลของติวเตอร์|
+|Get all review messages for tutor|`GET /tutor/:tutorid/reviews`|Tutor Review|Tutor ID|comments ที่ติวเตอร์ได้มา|
 ---
 * **Action:** ย้อนกลับไปหน้ารายละเอียดข้อเสนอ
+   * **Descriptive view**
+      * `Input`: ข้อเสนอที่ถูกเลือกมาแล้ว
+      * `Output`: รายละเอียดข้อเสนอ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get offer detail|`GET /offers/offerdetail/:offerid`|Offer|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get offer detail|`GET /offers/:studentid/offerdetail/:offerid`|Offer|Offer ID และ Student ID|ข้อมูลข้อเสนอ|
 ---
 * **Action:** ย้อนกลับไปหน้ารายการข้อเสนอ
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: รายการข้อเสนอที่ได้รับ
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get offers|`GET /offers`|Offer|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get offers|`GET /offers/:studentid`|Offer|Student ID|รายการข้อเสนอ|
 ---
 * **Action:** ตรวจสอบรายละเอียดข้อเสนอ
 
