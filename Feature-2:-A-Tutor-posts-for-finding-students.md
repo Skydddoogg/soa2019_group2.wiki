@@ -13,10 +13,15 @@
 
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้าสร้างประกาศหาผู้เรียน
+   * **Descriptive view**
+      * `Input`: ผู้เรียนที่ทำการเข้าสู่ระบบแล้ว
+      * `Output`: ฟอร์มกรอกข้อมูลสำหรับการสร้างประกาศหาติวเตอร์
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|
+   * **Technical view**
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get learner-finding form|`GET /findinglearnerform`|Learner-Finding Post|||
 ---
 * **Action:** โพสต์ประกาศ
 
