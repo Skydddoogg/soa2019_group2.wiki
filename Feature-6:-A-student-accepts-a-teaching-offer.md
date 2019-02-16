@@ -1,3 +1,6 @@
+## **UI**
+![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A%20student%20accepts%20a%20teaching%20offer1.png?raw=true)
+![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A%20student%20accepts%20a%20teaching%20offer2.png?raw=true)
 ## **:vertical_traffic_light: User Flow**
 * ขั้นตอนที่ 1: ไปที่หน้ารายการข้อเสนอเพื่อดูข้อเสนอทั้งหมดที่เข้ามา
 * ขั้นตอนที่ 2: เลือกข้อเสนอที่ต้องการดูรายละเอียด
