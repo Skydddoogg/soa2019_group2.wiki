@@ -15,7 +15,10 @@
 * `Posting service`
    * **Database**: Firebase real-time database
       * Pros:
+         * หากมีการแก้ไขโพสต์ จะทำให้คนที่กำลังดูเห็นความเปลี่ยนแปลงทันที
+         * หากมีการรับงานสอนไปแล้ว ความที่เป็น real-time จะทำให้ไม่เกิดการรับงานซ้ำ (การกดแบบฟอร์มซ้ำ ยกตัวอย่างเช่น การจองตั๋วหนัง)
       * Cons:
+         * รูปแบบข้อมูลของการโพสต์ไม่เหมาะกับการเก็บแบบ JSON
 * `Tutor service`
    * **Database**: Firebase real-time database
       * Pros:
