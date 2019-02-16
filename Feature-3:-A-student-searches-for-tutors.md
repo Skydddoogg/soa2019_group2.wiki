@@ -1,4 +1,4 @@
-## **UI**
+## **:scissors: Prototype**
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A-student-searches-for-tutors-ui.png?raw=true)
 ## **:vertical_traffic_light: User Flow**
 * ขั้นตอนที่ 1: เข้าไปยังหน้าสำหรับค้นหาติวเตอร์
