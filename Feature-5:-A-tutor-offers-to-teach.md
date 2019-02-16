@@ -1,7 +1,7 @@
-### **:scissors: Prototype**
+## **:scissors: Prototype**
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A%20tutor%20offers%20to%20teach1.png?raw=true)
 ![](https://github.com/Skydddoogg/soa2019_group2/blob/master/images/A%20tutor%20offers%20to%20teach2.png?raw=true)
-### **User Flow**
+## **:vertical_traffic_light: User Flow**
 * ขั้นตอนที่ 1 : ไปที่หน้านักเรียนประกาศหาผู้สอน
 * ขั้นตอนที่ 2 : ไปหน้าค้นหานักเรียน
 * ขั้นตอนที่ 3 : แสดงผลลัพธ์จากตัวกรองที่กรอกไป
