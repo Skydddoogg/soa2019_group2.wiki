@@ -59,12 +59,6 @@
    There is no event.
 
 ---
-* **Action:** ย้อนกลับไปค้นหาติวเตอร์ใหม่อีกครั้ง
-
-|Event|Endpoint URL|Service|Request|Response|
-|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
-|Get search form|`GET /searchform`|Search|
----
 * **Action:** ย้อนกลับไปเลือกติวเตอร์คนอื่นจากผลลัพธ์
    * **Descriptive view**
       * `Input`: ชื่อติวเตอร์, ตัวเลือกการกรองติวเตอร์
