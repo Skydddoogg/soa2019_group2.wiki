@@ -29,7 +29,7 @@
    * **Technical view**
 
 |Event|Endpoint URL|Service|Request|Response|
-|-------------|:-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
 |Search|`GET /searchform/search`|Search|Tutor Name, Tutor Tags|List of Tutors|
 ---
 * **Action:** เลือกติวเตอร์จากผลลัพธ์การค้นหาที่ปรากฏ
@@ -40,7 +40,7 @@
    * **Technical view**
 
 |Event|Endpoint URL|Service|Request|Response|
-|-------------|:-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
 |Get a selected tutor's information|`GET /tutor/:tutorid/information`|Tutor|Tutor ID|Tutor Profile|
 ---
 * **Action:** ติดต่อติวเตอร์เพื่อสอบถามข้อมูลเพิ่มเติม
@@ -51,7 +51,7 @@
    * **Technical view**
 
 |Event|Endpoint URL|Service|Request|Response|
-|-------------|:-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
 |See tutor's contacts|`GET /tutor/:tutorid/information/contacts`|Tutor|Contact Type|Contact Information|
 ---
 * **Action:** ยกเลิกการค้นหา
@@ -62,7 +62,7 @@
 * **Action:** ย้อนกลับไปค้นหาติวเตอร์ใหม่อีกครั้ง
 
 |Event|Endpoint URL|Service|Request|Response|
-|-------------|:-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
 |Get search form|`GET /searchform`|Search|
 ---
 * **Action:** ย้อนกลับไปเลือกติวเตอร์คนอื่นจากผลลัพธ์
@@ -73,7 +73,7 @@
    * **Technical view**
 
 |Event|Endpoint URL|Service|Request|Response|
-|-------------|:-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
 |Search|`GET /searchform/search`|Search|Tutor Name, Tutor Tags|List of Tutors|
 ---
 * **Action:** ยกเลิกการติดต่อกับติวเตอร์
@@ -84,6 +84,6 @@
    * **Technical view**
 
 |Event|Endpoint URL|Service|Request|Response|
-|-------------|:-------------:|:-------------:|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
 |Get a selected tutor's information|`GET /tutor/:tutorid/information`|Tutor|Tutor ID|Tutor Profile|
 ---
