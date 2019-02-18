@@ -23,27 +23,34 @@
 
 ## **:scroll: Detailed Actions**
 * **Action:** ไปที่หน้านักเรียนประกาศหาผู้สอน
-
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get student posts|`GET /studentposts`|Student|
+    * **Descriptive view**
+      * `Input`: เข้าสู่ระบบในฐานะ ติวเตอร์
+      * `Output`: แสดงข้อมูลการโพสทั้งหมดของนั
+    * **Technical view**
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get student posts|`GET /studentposts`|Student|Students's posts|All students's posts|
 ---
 * **Action:** ไปหน้าค้นหานักเรียน
+   * **Descriptive view**
+         * `Input`: -
+         * `Output`: แสดงหน้าเพื่อกรอกข้อมูลค้นหานักเรียน
+   * **Technical view**
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get search student form|`GET /searchstudent`|Search student service|
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get search student form|`GET /searchstudent`|Search student service|-|-|
 ---
-* **Action:** ไปหน้าค้นหานักเรียน
 
-There is no event
-
----
 * **Action:** แสดงผลลัพธ์จากตัวกรองที่กรอกไป
+    * **Descriptive view**
+      * `Input`: กรอกข้อมูลค้นหา
+      * `Output`: ผลลัพธ์การค้นหา (ลิสต์รายละเอียดที่นักเรียนโพส)
+    * **Technical view**
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get search result|`GET /studentsearch/searchresult`|Search student service|
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get search result|`GET /studentsearch/searchresult`|Search student service|Student Tags|List of students|
 ---
 
 * **Action:** เปลี่ยนตัวกรองที่กรอกไปใหม่
@@ -52,10 +59,14 @@ There is no event
 
 ---
 * **Action:** เลือกเสนอการสอนให้กับนักเรียน
+    * **Descriptive view**
+      * `Input`: -
+      * `Output`: แสดงชื่อ และรายละเอียด ของนักเรียนที่กำลังจะเสนอสอน
+    * **Technical view**
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get teaching offer|`GET /offers/:studentId/teachingoffer`|Offer|
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get teaching offer|`GET /offers/:studentId/teachingoffer`|Offer|Student ID, Offer ID|Student ID, Post ID|
 ---
 * **Action:** ยกเลิกข้อความเสนอการสอน
 
@@ -63,8 +74,13 @@ There is no event
 
 ---
 * **Action:** ยืนยันข้อความเสนอการสอน
+    * **Descriptive view**
+      * `Input`: กรอกข้อความการเสนอสอน
+      * `Output`: แสดงข้อความยืนยันสถานะการส่ง
+    * **Technical view**
 
-|Event|Endpoint URL|Service|
-|-------------|:-------------:|:-------------:|
-|Get student posts|`GET /studentposts`|Student|
+
+|Event|Endpoint URL|Service|Request|Response|
+|-------------|:-------------:|:-------------:|:-------------:|:-------------:|
+|Get student posts|`GET /studentposts`|Student|Student ID, Offer ID|Student ID, Post ID|
 ---
