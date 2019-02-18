@@ -27,27 +27,30 @@
       * Cons:
          * firebase ต้องดึงข้อมูลติวเตอร์ทั้งหมด จึงทำให้เกิดความล่าช้าเนื่องจากข้อมูลมีขนาดใหญ่ 
 * `Offer service`
+   * **Database**: Firebase real-time database
       * Pros:
          * หากมีการยื่นข้อเสนองานสอนมา จะทำให้ผู้ที่ได้รับข้อเสนอมีการแจ้งเตือนทันที
       * Cons:
          * รูปแบบข้อมูลของการส่งข้อเสนอไม่เหมาะกับการเก็บแบบ JSON
-   * **Database**: Firebase real-time database
+   
 
 
 ## **:scroll: Detailed Actions**
+
 * **Action:** ไปที่หน้านักเรียนประกาศหาผู้สอน
     * **Descriptive view**
       * `Input`: เข้าสู่ระบบในฐานะ ติวเตอร์
       * `Output`: แสดงข้อมูลการโพสทั้งหมดของนั
     * **Technical view**
+
 |Event|Endpoint URL|Service|Request|Response|
 |-------------|:-------------:|:-------------:|:-------------:|:-------------:|
 |Get student posts|`GET /studentposts`|Student|Students's posts|All students's posts|
 ---
 * **Action:** ไปหน้าค้นหานักเรียน
    * **Descriptive view**
-         * `Input`: -
-         * `Output`: แสดงหน้าเพื่อกรอกข้อมูลค้นหานักเรียน
+     * `Input`: -
+     * `Output`: แสดงหน้าเพื่อกรอกข้อมูลค้นหานักเรียน
    * **Technical view**
 
 |Event|Endpoint URL|Service|Request|Response|
