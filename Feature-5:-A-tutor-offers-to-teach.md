@@ -15,9 +15,22 @@
 ## **:zap: Services**
 * `Search student service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * สามารถดึง object ของติวเตอร์โดยเป็น class model ทำให้สามารถดึงข้อมูลมาทีเดียว แล้วค่อยทำไปใช้ในหน้าดูข้อมูลติวเตอร์ได้
+      * Cons:
+         * ไม่จำเป็นต้องใช้ความเร็วขนาด real-time
 * `Student service`
    * **Database**: Firebase real-time database
+      * Pros:
+         * เนื่องจากเป็น NoSQL ทำให้ประหยัด Query ไม่ต้อง join ข้อมูลหลาย table เราสามารถดึงออกมาเป็นก้อน object ผ่าน class model
+         * หากติวเตอร์มีการอัพเดทข้อมูลจะทำให้ผู้เรียนสามารถเห็นข้อมูลที่เปลี่ยนแปลงได้ทันที เช่น เวลาที่สะดวกสอน
+      * Cons:
+         * firebase ต้องดึงข้อมูลติวเตอร์ทั้งหมด จึงทำให้เกิดความล่าช้าเนื่องจากข้อมูลมีขนาดใหญ่ 
 * `Offer service`
+      * Pros:
+         * หากมีการยื่นข้อเสนองานสอนมา จะทำให้ผู้ที่ได้รับข้อเสนอมีการแจ้งเตือนทันที
+      * Cons:
+         * รูปแบบข้อมูลของการส่งข้อเสนอไม่เหมาะกับการเก็บแบบ JSON
    * **Database**: Firebase real-time database
 
 
