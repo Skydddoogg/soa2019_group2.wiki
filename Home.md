@@ -11,7 +11,6 @@
 * `Tutor`
 ## **:star: Features**
 * [ผู้เรียนประกาศหา Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-1:-A-student-posts-for-finding-tutor)
-* [Tutor ประกาศหาผู้เรียน](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-2:-A-Tutor-posts-for-finding-students)
 * [ผู้เรียนค้นหา Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-3:-A-student-searches-for-tutors)
 * [ผู้เรียนรีวิว Tutor](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-4:-A-student-review-tutor)
 * [Tutor เสนอสอนให้ผู้เรียน](https://github.com/Skydddoogg/soa2019_group2/wiki/Feature-5:-A-tutor-offers-to-teach)
